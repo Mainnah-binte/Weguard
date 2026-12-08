@@ -1,0 +1,27 @@
+# Android / Gradle
+.gradle/
+**/build/
+**/.gradle/
+local.properties
+**/local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+
+# Local secrets and service configuration
+google-services.json
+**/google-services.json
+.env
+.env.*
+!local.properties.example
+
+# Signing keys
+*.jks
+*.keystore
+key.properties
+
+# Logs
+*.log

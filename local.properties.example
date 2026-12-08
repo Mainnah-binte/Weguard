@@ -1,0 +1,3 @@
+# Copy the Geoapify key from your Geoapify account.
+# Rename/copy this file to local.properties and replace the placeholder.
+GEOAPIFY_API_KEY=YOUR_GEOAPIFY_API_KEY
