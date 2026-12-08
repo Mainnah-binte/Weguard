@@ -91,7 +91,7 @@ This file is intentionally not included in this repository. Do not commit privat
 GEOAPIFY_API_KEY=YOUR_GEOAPIFY_API_KEY
 ```
 
-Android Studio normally creates the Android SDK path in `local.properties`; if it does not, add the correct `sdk.dir` for your computer. Never commit `local.properties` or publish your API key.
+Android Studio normally creates the Android SDK path in `local.properties`; if it does not, add the correct `sdk.dir` for your computer.
 
 ### 4. Open and run
 
@@ -102,7 +102,7 @@ Android Studio normally creates the Android SDK path in `local.properties`; if i
 
 ## Permissions
 
-Depending on the feature being used, WeGuard may request location, notification, phone-call, SMS, or camera permissions. Grant only the permissions needed for the feature you are testing.
+Depending on the feature being used, WeGuard may request location, notification, phone-call, SMS, or camera permissions. Grant only the permissions needed for the feature testing.
 
 ## Security notes
 
@@ -111,13 +111,3 @@ Depending on the feature being used, WeGuard may request location, notification,
 - Configure Firebase Authentication, Firestore security rules, and API-key restrictions before deploying or sharing a production build.
 - A key embedded in an Android app can be extracted from the application package. Restrict the Geoapify key by allowed APIs and application usage where supported; use server-side mediation for sensitive operations.
 - This repository is a student project and should not be treated as a certified emergency-response service.
-
-## Author / project
-
-**Project:** WeGuard — A Mobile Application for Women's Safety, Tracking and Emergency Assistance  
-**Department:** Computer Science and Engineering  
-**University:** Premier University
-
-## License
-
-No license has been specified yet. Unless a license is added, all rights remain with the copyright holder; others should not assume they have permission to reuse or redistribute the code.
