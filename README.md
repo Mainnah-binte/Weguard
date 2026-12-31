@@ -63,7 +63,7 @@ WGuard/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/WeGuard.git
+git clone https://github.com/Mainnah-binte/WeGuard.git
 cd WeGuard
 ```
 
@@ -111,3 +111,5 @@ Depending on the feature being used, WeGuard may request location, notification,
 - Configure Firebase Authentication, Firestore security rules, and API-key restrictions before deploying or sharing a production build.
 - A key embedded in an Android app can be extracted from the application package. Restrict the Geoapify key by allowed APIs and application usage where supported; use server-side mediation for sensitive operations.
 - This repository is a student project and should not be treated as a certified emergency-response service.
+
+Author & Copyright: Developed by Mothmainnah Ali (© 2026). All rights reserved. Please provide proper credit if you reference or fork this project.
