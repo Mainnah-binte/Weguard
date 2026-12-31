@@ -61,7 +61,7 @@ WGuard/
 ##  Download & Install (APK)
 Want to test the app directly without setting up the source code? 
 
- **[Download Latest APK (WeGuard v1.0)](https://github.com)**
+ **[Download Latest APK (WeGuard v1.0)](https://github.com/Mainnah-binte/Weguard/releases/download/v1.0/WeGuard.apk)**
 
 1. Open the link above and download the `.apk` file from the **Assets** section.
 2. Install it on your Android device (enable **"Install from unknown sources"** if prompted).
